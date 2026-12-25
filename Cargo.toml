@@ -1,0 +1,44 @@
+# VXT: the V-Synth XT emulator's engine by Zerosize Audio (upstream/) and the port's own crate.
+[workspace]
+resolver = "3"
+members = ["upstream/crates/*", "plugin"]
+exclude = ["upstream/crates/plugin"]
+[workspace.package]
+edition = "2024"
+rust-version = "1.97"
+license = "MIT OR Apache-2.0"
+publish = false
+[workspace.dependencies]
+vsynth-pkg = { path = "upstream/crates/vsynth-pkg" }
+ssfdc = { path = "upstream/crates/ssfdc" }
+fat16 = { path = "upstream/crates/fat16" }
+sh4 = { path = "upstream/crates/sh4" }
+esp-dsp = { path = "upstream/crates/esp-dsp" }
+sh4-jit = { path = "upstream/crates/jit" }
+machine = { path = "upstream/crates/machine" }
+thiserror = "2"
+anyhow = "1"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+flate2 = "1"
+png = "0.17"
+sha2 = "0.10"
+serde = { version = "1", features = ["derive"] }
+serde_bytes = "0.11"
+bincode = { version = "2", features = ["serde"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"
+cast_possible_truncation = "allow"
+cast_lossless = "allow"
+cast_sign_loss = "allow"
+cast_possible_wrap = "allow"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+opt-level = 3
+panic = "unwind"

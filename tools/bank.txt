@@ -1,0 +1,182 @@
+# VXT's own 128 presets, made for this port. "def": a family. "[category family]": what the lines under it start with. Then: name | what differs.
+# Settings by their key (tools/gen.py). @m @c @r: an effect's values in order. "level name n": set by tools/level.py.
+# line=NOTE:PATTERN fills the next line of the arpeggio (X loud, x, o soft, - tie, . rest); aclear drops the family's lines.
+def base = o1sw=1 asw=1 ar=30 bendup=2 benddn=2 poly=1 x1src=1 x1d1=18 x1s1=12 x1d2=39 x1s2=12 alevel=60 x2src=107 x2d1=65 x2s1=45 x3src=97 x3d1=43 x3s1=20 o1rate=88 o2rate=86 o1lfo=1 o2lfo=1 amfx=127 line=60:xoxoxoxoxoxoxoxo aend=32 agrid=3 adur=70 ashuf=50
+def tvf = c1sw=1 c1type=10
+def velcut = x2d2=43 x2s2=18
+def room = arev=30 rsw=1 rtype=1 rlevel=80 @r=6,15,13,1,15,2,15,18
+def hall = arev=60 rsw=1 rtype=4 rlevel=95 @r=6,16,13,1,15,2,15,32
+def big = arev=90 rsw=1 rtype=5 rlevel=110 @r=8,16,13,1,15,2,15,40
+def plate = arev=45 rsw=1 rtype=7 rlevel=90 @r=6,15,13,1,15,2,15,22
+def gate = arev=60 rsw=1 rtype=8 rlevel=100 @r=6,15,13,1,15,2,15,18
+def cho = acho=80 csw=1 ctype=1 clevel=100 @c=16,0,0,16,0,3,20,55
+def wide = acho=110 csw=1 ctype=4 clevel=115 @c=16,0,0,16,0,14,50,60
+def flg = acho=100 csw=1 ctype=6 clevel=110 @c=16,0,8,16,0,90,30,70
+def dly = amfx=127 msw=1 mtype=11 mlevel=120 @m=2,104,40,1,60,6,36,2,36,24,6,15,2,15,15,118
+def tape = amfx=127 msw=1 mtype=10 mlevel=122 @m=2,45,40,48,70,60,60,66,3,40,30,30,15,13,2,15
+def taps = amfx=127 msw=1 mtype=12 mlevel=95 @m=110,109,112,115,120,112,50,90,100,80,60,0,0,126,9,118
+def back = amfx=127 msw=1 mtype=13 mlevel=100 @m=20,100,70,6,36,2,36,50,6,15,2,15,2,126,9,118
+def space = amfx=127 msw=1 mtype=18 mlevel=110 @m=3,60,6,20,2,15,90,6,15,2,15,6,15,2,15,15
+def phas = amfx=127 msw=1 mtype=23 mlevel=115 @m=1,40,60,110,80,0,20,20,1,2,15,2,15,2,15,6
+def rot = amfx=127 msw=1 mtype=25 mlevel=115 @m=0,20,100,5,127,55,110,6,120,110,8,30,2,15,15,6
+def pan = amfx=127 msw=1 mtype=26 mlevel=115 @m=1,4,80,100,90,6,15,2,15,80,6,15,15,15,15,36
+def dist = amfx=127 msw=1 mtype=5 mlevel=90 @m=1,1,64,1,2,73,6,20,2,15,1,0,1,2,0,100
+def bass = $tvf c1p1=42 c1p2=20 c1p4=20 c1p5=34 c1d=72 c1s=20 c1r=40 ad=100 as=100 ar=22 poly=0 $velcut
+def lead = $tvf c1p1=92 c1p2=20 c1p4=40 c1p5=14 c1d=80 c1s=60 ar=34 poly=0 portasw=1 porta=24 legato=1 $dly $plate
+def pad = $tvf c1p1=74 c1p2=12 c1p5=16 c1a=88 c1d=100 c1s=70 c1r=90 aa=80 as=120 ar=92 o2sw=1 o2fine=8 o1fine=-8 $wide $hall
+def keys = $tvf c1p1=86 c1p2=6 c1p4=40 c1p5=20 c1d=82 c1s=30 c1r=60 ad=100 as=50 ar=52 $velcut $cho $room
+def pluck = $tvf c1p1=52 c1p2=26 c1p4=40 c1p5=46 c1d=62 c1s=0 c1r=50 ad=82 as=0 ar=56 $velcut $dly $room
+def brass = $tvf c1p1=62 c1p2=10 c1p4=30 c1p5=36 c1a=30 c1d=84 c1s=60 c1r=44 aa=14 as=115 ar=40 o2sw=1 o2fine=9 o1fine=-7 $velcut $cho $room
+def strings = $tvf c1p1=88 c1p2=4 c1p4=40 aa=52 as=125 ar=64 o2sw=1 o2fine=10 o1fine=-9 $wide $hall
+def vox = o1type=1 aa=40 as=125 ar=64 $tvf c1p1=110 $wide $hall
+def poly = $tvf c1p1=78 c1p2=16 c1p4=40 c1p5=24 c1d=84 c1s=40 c1r=56 ad=104 as=90 ar=48 o2sw=1 o2fine=7 o1fine=-7 $velcut $cho $plate
+def seq = $tvf c1p1=52 c1p2=34 c1p4=30 c1p5=40 c1d=60 c1s=0 c1r=40 ad=86 as=30 ar=36 $velcut $dly arpsw=1 adur=60 aoct=1 tempo=1240
+def perc = o1type=1 ad=90 as=0 ar=60 $room
+def loop = o1type=1 o1tempo=1 o1vari=1 as=127 ar=20 $tvf c1p1=120 tempo=1240
+def fx = as=127 ar=90 $hall
+def plain = ar=20
+[4 bass]
+Croydon Low |
+Round Sub | o1ana=3 c1sw=0 o2sw=1 o2ana=2 o2level=50
+Rubber Room | o1ana=1 o1pw=20 c1p1=34 c1p2=50 c1p5=50 c1d=60 c1s=0 c1p1=48
+XT Acid | c1type=16 @1=60,4,30,45,80,25,38,0,0,0,110 c1d=56 c1s=0 portasw=1 porta=20 legato=1
+Square Boot | o1ana=7 o1sublvl=90 o1suboct=1 c1p1=46
+Fat Seven | o1ana=11 o1fat=50 o1detune=20 c1p1=50 c1p3=5
+Feedback Low | o1ana=12 o1pw=25 c1p1=60 c1p2=10 c1p1=84 as=127
+X-Mod Growl | o1ana=13 o1pw=30 c1p1=56 c1p5=24 $dist
+Sync Bass | o2sw=1 modsw=1 modtype=4 o2coarse=12 o2pitenv=20 o2pd=60 o2ps=0 c1p1=70
+FM Boiler | o1ana=3 o2sw=1 o2ana=3 modsw=1 modtype=2 modlvl=100 c1p1=90 ad=86 as=70
+Reese Street | o2sw=1 o1fine=-18 o2fine=18 c1p1=50 c1p5=0 as=127
+MG Table | o1type=1 o1pcm=35 c1p1=70
+Reso Table | o1type=1 o1pcm=34 c1p1=90 o1time=10
+Two Filters | c1type=9 @1=0,50,30,76,0,0,79,20,64 o1ana=1
+Dirty Amp | c2sw=1 c2type=3 c1p1=50 o1ana=6
+Dub Pressure | o1ana=2 o1sublvl=70 c1p1=40 c1p5=10 $tape $room c1p1=66 o2sw=1 o2ana=1 o2coarse=-12 o2level=100
+Low Flange | o1ana=6 o1sublvl=60 c1p1=52 $flg
+LA Bottom | o1ana=9 o2sw=1 o2ana=10 o2coarse=12 o2level=60
+[9 lead]
+Clear Saw | o2sw=1 o2fine=9
+Seven Up | o1ana=11 o1fat=70 o1detune=34 poly=1 c1p1=110 $wide $hall
+Sync Tear | o2sw=1 modsw=1 modtype=4 o2coarse=12 o2pitenv=22 o2pa=0 o2pd=80 o2ps=20 c1p1=110 modlvl=127 ad=127 as=127 c1p1=124 c1s=127 o2ps=60
+Whistler | o1ana=3 c1sw=0 o1pitlfo=6 o1delay=60
+Hollow Reed | o1ana=1 o1pw=30 c1p1=76 aa=10
+Comb Fiddle | c1type=8 @1=3,64,26 aa=16 o1pitlfo=4 o1delay=60
+Shaper Lead | c2sw=1 c2type=2 c1p1=80 o2sw=1 o2fine=7 c1p1=110
+Ring Beacon | o1ana=3 o2sw=1 o2ana=3 o2coarse=19 modsw=1 modtype=1 modlvl=60
+Glide Horn | o1ana=6 c1p1=66 c1p5=30 porta=44 aa=12
+Bit Lead | c2sw=1 c2type=15 o1ana=7 o2sw=1 o2ana=7 o2fine=6
+Octave Line | o2sw=1 o2coarse=12 o2ana=1 o2level=80
+Fifth Avenue | o2sw=1 o2coarse=7 o2fine=5
+Juno Solo | o1ana=5 o1pwlfo=30 o1sublvl=40
+Amped Up | c2sw=1 c2type=3 c1p1=100 c1p2=40 $dist
+Shaku Air | o1type=1 o1pcm=97 c1p1=115 poly=1 porta=0 portasw=0 $hall
+Oboe Theme | o1type=1 o1pcm=100 c1p1=115 portasw=0 $hall
+LA Lead | o1ana=9 o2sw=1 o2ana=10 o2fine=8
+[10 pad]
+Slow Weather |
+Seven Seas | o1ana=11 o1fat=40 o1detune=24 o2sw=0 c1p1=80
+Sweep Glass | o1type=1 o1pcm=39 o2type=1 o2pcm=47 o1time=-30 o2time=-40
+Vox Drift | o1type=1 o1pcm=50 o2type=1 o2pcm=115 o1time=-20 c1p1=96
+Nautical | o1type=1 o1pcm=51 o2sw=0 o1time=-30 o1formant=-10 c1p1=100 c1p1=125
+OB Morning | o1type=1 o1pcm=53 o2ana=1 o2level=70
+Band Passing | c1p3=1 c1p2=8 c1p6=20 c1rate=24 c1p1=66 c1p1=84 o1ana=6 o2ana=6 c1p5=30
+High Mist | c1p3=2 c1p1=60 c1p6=16 c1rate=20 o1ana=6
+Comb Cloud | c2sw=1 c2type=8 @2=2,50,14 c1p1=80 c1p1=100
+Reso Hall | c2sw=1 c2type=5 c1p1=90 $big c1p1=110
+Phase Tide | $phas o1ana=6 o2ana=6
+Aliased Sky | o1type=1 o1pcm=52 o2sw=0 o1formant=10 $big o2sw=1 o2ana=2 o2level=100 aa=60 c1p1=110
+Atmos Wave | o1type=1 o1pcm=72 o2ana=2 o2level=70 c1p1=100
+PWM Blanket | o1ana=1 o2ana=1 o1pwlfo=30 o2pwlfo=-30 o1rate=30 o2rate=36
+Reverse Dusk | $back c1p1=68
+Far Fifths | o2coarse=7 c1p1=66 $space
+Noise Coast | o2ana=8 o2level=50 c1p1=70 c1p6=20 c1rate=16 $big
+Table Drift | o1type=1 o1pcm=45 o2type=1 o2pcm=41 o1time=-40 o2time=-30 c1p1=96
+[1 keys]
+Soft Tines | o1type=1 o1pcm=75 c1p1=110
+Stage Left | o1type=1 o1pcm=76 c1p1=110 $pan
+Wurly Bark | o1type=1 o1pcm=77 c1p1=100 c2sw=1 c2type=3
+Clav Slap | o1type=1 o1pcm=78 c1p1=80 c1p2=30 c1p5=40 c1d=50
+Upright XT | o1type=1 o1pcm=74 c1p1=120 $hall
+FM Tine | o1ana=3 o2sw=1 o2ana=3 o2coarse=24 modsw=1 modtype=2 modlvl=110 c1p1=120 ad=92 as=0
+Glass Mallet | o1type=1 o1pcm=83 c1p1=115 $hall
+Toy Box | o1type=1 o1pcm=82 coarse=12 c1p1=110 $dly
+[2 keys]
+Drawbar XT | o1type=1 o1pcm=80 c1sw=0 as=127 ad=0 ar=16 $rot
+E-Organ | o1type=1 o1pcm=79 c1sw=0 as=127 ad=0 ar=16
+Sine Organ | o1ana=3 o2sw=1 o2ana=3 o2coarse=19 o2level=70 c1sw=0 as=127 ar=16 $rot
+[3 pluck]
+Nylon Night | o1type=1 o1pcm=85 c1p1=110 ad=104
+Clean Strat | o1type=1 o1pcm=86 c1p1=110 ad=104 $cho
+Santur Rain | o1type=1 o1pcm=89 c1p1=110 ad=100 $taps
+Sitar Bus | o1type=1 o1pcm=91 c1p1=110 ad=104 $flg
+[11 pluck]
+Snap Saw |
+Square Drop | o1ana=1 c1p2=44
+Metal String | c2sw=1 c2type=5 c1p1=80
+Comb Harp | c1type=8 @1=2,70,30 $hall
+Seven Stab | o1ana=11 o1fat=60 o1detune=30 ad=74 c1p1=70 $gate
+Biwa Echo | o1type=1 o1pcm=88 c1p1=110 ad=100 $back
+Pizz Drop | o1type=1 o1pcm=113 c1p1=115 ad=90 $hall alevel=40
+[6 brass]
+XT Brass |
+Seven Horns | o1ana=11 o1fat=50 o1detune=24 o2sw=0
+Trumpet Hall | o1type=1 o1pcm=104 o2sw=0 c1p1=100 c1p5=16 $hall
+Low Section | o1ana=6 o2ana=6 o2coarse=-12 c1p1=50 alevel=40
+Sax Smoke | o1type=1 o1pcm=106 o2sw=0 c1p1=104 c1p5=10 $tape
+[5 strings]
+Saw Ensemble | o1ana=6 o2ana=6 alevel=40
+Violin Line | o1type=1 o1pcm=110 o2sw=0 c1p1=115
+Cello Floor | o1type=1 o1pcm=111 o2sw=0 c1p1=110 alevel=40
+Solina Bus | o1ana=0 o2ana=0 o2coarse=12 c1p3=2 c1p1=40 $space
+Bowed Wire | o1type=1 o1pcm=110 o2ana=6 o2level=60 c2sw=1 c2type=8 @2=3,50,20 o1level=96 o2level=40 alevel=40
+[8 vox]
+Aah Room | o1pcm=116
+Synth Oohs | o1pcm=114
+Choir Tilt | o1pcm=115 o1formant=-14
+Child Choir | o1pcm=116 o1formant=20
+Formant Walk | o1pcm=42 o1frmlfo=30 o1rate=30
+Robot Aah | o1pcm=116 o1robot=1 o1formant=-6 $phas
+Vocoded Air | o1pcm=120 aa=0 $dly
+[7 vox]
+Flute Loft | o1pcm=94 aa=10 ar=34
+Clari Dusk | o1pcm=99 aa=10 ar=34
+Steam Pipe | o1pcm=96 aa=0 ar=40 $tape
+[11 poly]
+Poly One | alevel=40 c1p2=8
+Juno Sunday | o1ana=5 o2sw=0 o1sublvl=50 o1pwlfo=24 o1rate=40
+Trance Wall | o1ana=11 o2ana=11 o1fat=80 o2fat=80 o1detune=40 o2detune=44 c1p1=115 $wide $hall
+Phase Poly | $phas o1ana=6 o2ana=1 alevel=40
+Digital Mist | o1type=1 o1pcm=45 o2type=1 o2pcm=54 o2level=30 c1p1=100
+Sideband Key | c1sw=1 c2sw=1 c2type=6 ad=80 as=30
+Ring Glass | o1ana=3 o2ana=3 o2coarse=17 modsw=1 modtype=1 modlvl=50 c1p1=120 ad=96 as=0 ar=70
+[12 seq]
+Arp Runner | c1p1=60 c1p1=70 as=60
+Acid Ladder | c1type=16 @1=70,4,30,45,84,25,38,0,0,0,110 poly=0 motif=6 aoct=0 aclear line=60:X..x..x...x.x... line=63:......o......... line=70:...o.....x...... line=72:....X......-...x
+Two Octaves | o1ana=1 aoct=2 $tape aclear line=60:X.xoX.xoX.xoXoxo
+Escalator | motif=1 o1ana=6 $taps c1p1=84 as=80 aclear line=60:Xoxo.oxoXoxo.xoo o2sw=1 o2fine=7 o2ana=0 c1p1=100
+Random Lamp | motif=3 aoct=2 o1ana=3 o2sw=1 o2ana=3 o2coarse=12 modsw=1 modtype=2 c1p1=110
+House Chord | o1ana=5 o2coarse=7 c1p1=60 o2sw=1 $plate motif=5 aoct=0 aclear line=60:x..x..x...x..x..
+[13 perc]
+XT Kick | o1pcm=133 $gate arev=30
+Analog Snare | o1pcm=151
+House Hit | o1pcm=73 $hall
+Daiko Hall | o1pcm=218 $big
+Metal Fall | o1pcm=66 o1time=-20 $big
+Triangle Sky | o1pcm=214 $hall
+Cowbell Row | o1pcm=186
+Gong Reverse | o1pcm=180 o1time=-30 $back o1time=0 ad=127 as=60 o1vari=1
+[14 loop]
+Break Easy | o1pcm=17
+Tekno Hop | o1pcm=9 c1p1=100 c1p2=20
+Flanged Loop | o1pcm=8 $flg
+House Pusher | o1pcm=18
+Motion Loop | o1pcm=32 $phas
+[15 fx]
+Pink Tide | o1ana=8 $tvf c1p1=60 c1p2=60 c1p6=40 c1rate=20 c1p2=30
+Water Room | o1type=1 o1pcm=64 $big
+Laser Yard | o1type=1 o1pcm=59 $dly
+Falling Lift | o1ana=11 o1pitenv=-60 o1pa=0 o1pd=127 o1ps=0 $big
+Shift Alarm | o1ana=1 c1sw=1 c1type=14 @1=60,1,10,0,64 o1pitlfo=20 o1rate=40
+Vinyl Dust | o1type=1 o1pcm=62 c1sw=0 o1level=127
+[0 plain]
+Init |

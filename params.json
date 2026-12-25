@@ -1,0 +1,2385 @@
+{
+ "params": [
+  {
+   "key": "inst",
+   "name": "VXT",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "view",
+   "name": "VIEW",
+   "options": [
+    "Main",
+    "List",
+    "Pcm",
+    "Ext"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "wheel",
+   "name": "LIST",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "preset",
+   "name": "PRESET",
+   "min": 0,
+   "max": 511,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 2
+  },
+  {
+   "key": "h1",
+   "name": "HOME E1",
+   "min": -63,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "h2",
+   "name": "HOME E2",
+   "min": -63,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "h3",
+   "name": "HOME E3",
+   "min": -63,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "h4",
+   "name": "HOME E4",
+   "min": -63,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "h5",
+   "name": "HOME E5",
+   "min": -63,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "h6",
+   "name": "HOME E6",
+   "min": -63,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "h7",
+   "name": "HOME E7",
+   "min": -63,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "h8",
+   "name": "HOME E8",
+   "min": -63,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1sw",
+   "name": "OSC 1 SWITCH",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o1type",
+   "name": "OSC 1 TYPE",
+   "options": [
+    "ANALOG",
+    "PCM",
+    "EXT IN"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o1ana",
+   "name": "OSC 1 WAVE",
+   "options": [
+    "SAW",
+    "SQUARE",
+    "TRIANGLE",
+    "SINE",
+    "RAMP",
+    "JUNO",
+    "HQ-SAW",
+    "HQ-SQUARE",
+    "NOISE",
+    "LA-SAW",
+    "LA-SQUARE",
+    "SUPER-SAW",
+    "FEEDBACK",
+    "X-MOD"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o1pcm",
+   "name": "OSC 1 PCM WAVE",
+   "min": 0,
+   "max": 511,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 1
+  },
+  {
+   "key": "o1vari",
+   "name": "OSC 1 VARIPHRASE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o1tempo",
+   "name": "OSC 1 TEMPO SYNC",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o1robot",
+   "name": "OSC 1 ROBOT VOICE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o1coarse",
+   "name": "OSC 1 COARSE",
+   "min": -48,
+   "max": 48,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1fine",
+   "name": "OSC 1 FINE",
+   "min": -50,
+   "max": 50,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1pitch",
+   "name": "OSC 1 PITCH",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1level",
+   "name": "OSC 1 LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1pw",
+   "name": "OSC 1 PW / MOD",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1fat",
+   "name": "OSC 1 FAT",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1detune",
+   "name": "OSC 1 DETUNE",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1impact",
+   "name": "OSC 1 IMPACT",
+   "min": 0,
+   "max": 40,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1sublvl",
+   "name": "OSC 1 SUB LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1suboct",
+   "name": "OSC 1 SUB OCTAVE",
+   "min": 0,
+   "max": 3,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1time",
+   "name": "OSC 1 TIME",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1formant",
+   "name": "OSC 1 FORMANT",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1pitlfo",
+   "name": "OSC 1 PITCH LFO",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1pitenv",
+   "name": "OSC 1 PITCH ENV",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1pwlfo",
+   "name": "OSC 1 PW LFO",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1pwenv",
+   "name": "OSC 1 PW ENV",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1timelfo",
+   "name": "OSC 1 TIME LFO",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1timeenv",
+   "name": "OSC 1 TIME ENV",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1frmlfo",
+   "name": "OSC 1 FORMANT LFO",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1frmenv",
+   "name": "OSC 1 FORMANT ENV",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1rate",
+   "name": "OSC 1 LFO RATE",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1delay",
+   "name": "OSC 1 LFO DELAY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1pa",
+   "name": "OSC 1 PITCH ATTACK",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1pd",
+   "name": "OSC 1 PITCH DECAY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1ps",
+   "name": "OSC 1 PITCH SUSTAIN",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1pr",
+   "name": "OSC 1 PITCH RELEASE",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o1lfo",
+   "name": "OSC 1 LFO WAVE",
+   "options": [
+    "TRI",
+    "SIN",
+    "SAW",
+    "SQR",
+    "TRP",
+    "S&H",
+    "RND",
+    "CHS"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o1sync",
+   "name": "OSC 1 LFO KEY SYNC",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o2sw",
+   "name": "OSC 2 SWITCH",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o2type",
+   "name": "OSC 2 TYPE",
+   "options": [
+    "ANALOG",
+    "PCM",
+    "EXT IN"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o2ana",
+   "name": "OSC 2 WAVE",
+   "options": [
+    "SAW",
+    "SQUARE",
+    "TRIANGLE",
+    "SINE",
+    "RAMP",
+    "JUNO",
+    "HQ-SAW",
+    "HQ-SQUARE",
+    "NOISE",
+    "LA-SAW",
+    "LA-SQUARE",
+    "SUPER-SAW",
+    "FEEDBACK",
+    "X-MOD"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o2pcm",
+   "name": "OSC 2 PCM WAVE",
+   "min": 0,
+   "max": 511,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 1
+  },
+  {
+   "key": "o2vari",
+   "name": "OSC 2 VARIPHRASE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o2tempo",
+   "name": "OSC 2 TEMPO SYNC",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o2robot",
+   "name": "OSC 2 ROBOT VOICE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o2coarse",
+   "name": "OSC 2 COARSE",
+   "min": -48,
+   "max": 48,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2fine",
+   "name": "OSC 2 FINE",
+   "min": -50,
+   "max": 50,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2pitch",
+   "name": "OSC 2 PITCH",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2level",
+   "name": "OSC 2 LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2pw",
+   "name": "OSC 2 PW / MOD",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2fat",
+   "name": "OSC 2 FAT",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2detune",
+   "name": "OSC 2 DETUNE",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2impact",
+   "name": "OSC 2 IMPACT",
+   "min": 0,
+   "max": 40,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2sublvl",
+   "name": "OSC 2 SUB LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2suboct",
+   "name": "OSC 2 SUB OCTAVE",
+   "min": 0,
+   "max": 3,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2time",
+   "name": "OSC 2 TIME",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2formant",
+   "name": "OSC 2 FORMANT",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2pitlfo",
+   "name": "OSC 2 PITCH LFO",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2pitenv",
+   "name": "OSC 2 PITCH ENV",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2pwlfo",
+   "name": "OSC 2 PW LFO",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2pwenv",
+   "name": "OSC 2 PW ENV",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2timelfo",
+   "name": "OSC 2 TIME LFO",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2timeenv",
+   "name": "OSC 2 TIME ENV",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2frmlfo",
+   "name": "OSC 2 FORMANT LFO",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2frmenv",
+   "name": "OSC 2 FORMANT ENV",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2rate",
+   "name": "OSC 2 LFO RATE",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2delay",
+   "name": "OSC 2 LFO DELAY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2pa",
+   "name": "OSC 2 PITCH ATTACK",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2pd",
+   "name": "OSC 2 PITCH DECAY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2ps",
+   "name": "OSC 2 PITCH SUSTAIN",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2pr",
+   "name": "OSC 2 PITCH RELEASE",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "o2lfo",
+   "name": "OSC 2 LFO WAVE",
+   "options": [
+    "TRI",
+    "SIN",
+    "SAW",
+    "SQR",
+    "TRP",
+    "S&H",
+    "RND",
+    "CHS"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "o2sync",
+   "name": "OSC 2 LFO KEY SYNC",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "struct",
+   "name": "STRUCTURE",
+   "options": [
+    "1 SERIES",
+    "2 DUAL",
+    "3 PARALLEL"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "modsw",
+   "name": "MOD SWITCH",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "modtype",
+   "name": "MOD TYPE",
+   "options": [
+    "MIX",
+    "RING + ORIG",
+    "FM + ORIG",
+    "ENV RING",
+    "OSC SYNC"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "modlvl",
+   "name": "MOD ORIGINAL LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "modatk",
+   "name": "ENV RING ATTACK",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "modrel",
+   "name": "ENV RING RELEASE",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "oct",
+   "name": "OCTAVE SHIFT",
+   "min": -3,
+   "max": 3,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "coarse",
+   "name": "COARSE TUNE",
+   "min": -48,
+   "max": 48,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "fine",
+   "name": "FINE TUNE",
+   "min": -50,
+   "max": 50,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "porta",
+   "name": "PORTA TIME",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "bendup",
+   "name": "BEND UP",
+   "min": 0,
+   "max": 48,
+   "default": 2,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "benddn",
+   "name": "BEND DOWN",
+   "min": 0,
+   "max": 48,
+   "default": 2,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "poly",
+   "name": "MONO / POLY",
+   "options": [
+    "MONO",
+    "POLY"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "legato",
+   "name": "LEGATO",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "portasw",
+   "name": "PORTAMENTO",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "arpsw",
+   "name": "ARPEGGIO",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "arphold",
+   "name": "ARP HOLD",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "tempo",
+   "name": "TEMPO",
+   "min": 200,
+   "max": 2500,
+   "default": 1200,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 1
+  },
+  {
+   "key": "c1sw",
+   "name": "COSM 1 SWITCH",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "c1type",
+   "name": "COSM 1 TYPE",
+   "options": [
+    "THROUGH",
+    "OVERDRIVE / DIST",
+    "WAVE SHAPE",
+    "AMP SIMULATOR",
+    "SPEAKER SIM",
+    "RESONATOR",
+    "1ST SIDEBANDFLT",
+    "2ND SIDEBANDFLT",
+    "COMB FILTER",
+    "DUAL FILTER",
+    "TVF",
+    "DYNAMIC TVF",
+    "COMPRESSOR",
+    "LIMITER",
+    "FREQ SHIFTER",
+    "LO-FI PROCESSOR",
+    "TB FILTER"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "c1p1",
+   "name": "COSM 1 PARAM 1",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1p2",
+   "name": "COSM 1 PARAM 2",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1p3",
+   "name": "COSM 1 PARAM 3",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1p4",
+   "name": "COSM 1 PARAM 4",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1p5",
+   "name": "COSM 1 PARAM 5",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1p6",
+   "name": "COSM 1 PARAM 6",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1p7",
+   "name": "COSM 1 PARAM 7",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1p8",
+   "name": "COSM 1 PARAM 8",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1a",
+   "name": "COSM 1 ATTACK",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1d",
+   "name": "COSM 1 DECAY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1s",
+   "name": "COSM 1 SUSTAIN",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1r",
+   "name": "COSM 1 RELEASE",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1rate",
+   "name": "COSM 1 LFO RATE",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1delay",
+   "name": "COSM 1 LFO DELAY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c1lfo",
+   "name": "COSM 1 LFO WAVE",
+   "options": [
+    "TRI",
+    "SIN",
+    "SAW",
+    "SQR",
+    "TRP",
+    "S&H",
+    "RND",
+    "CHS"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "c1sync",
+   "name": "COSM 1 LFO KEY SYNC",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "c2sw",
+   "name": "COSM 2 SWITCH",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "c2type",
+   "name": "COSM 2 TYPE",
+   "options": [
+    "THROUGH",
+    "OVERDRIVE / DIST",
+    "WAVE SHAPE",
+    "AMP SIMULATOR",
+    "SPEAKER SIM",
+    "RESONATOR",
+    "1ST SIDEBANDFLT",
+    "2ND SIDEBANDFLT",
+    "COMB FILTER",
+    "DUAL FILTER",
+    "TVF",
+    "DYNAMIC TVF",
+    "COMPRESSOR",
+    "LIMITER",
+    "FREQ SHIFTER",
+    "LO-FI PROCESSOR",
+    "TB FILTER"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "c2p1",
+   "name": "COSM 2 PARAM 1",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2p2",
+   "name": "COSM 2 PARAM 2",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2p3",
+   "name": "COSM 2 PARAM 3",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2p4",
+   "name": "COSM 2 PARAM 4",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2p5",
+   "name": "COSM 2 PARAM 5",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2p6",
+   "name": "COSM 2 PARAM 6",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2p7",
+   "name": "COSM 2 PARAM 7",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2p8",
+   "name": "COSM 2 PARAM 8",
+   "min": -100,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2a",
+   "name": "COSM 2 ATTACK",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2d",
+   "name": "COSM 2 DECAY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2s",
+   "name": "COSM 2 SUSTAIN",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2r",
+   "name": "COSM 2 RELEASE",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2rate",
+   "name": "COSM 2 LFO RATE",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2delay",
+   "name": "COSM 2 LFO DELAY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "c2lfo",
+   "name": "COSM 2 LFO WAVE",
+   "options": [
+    "TRI",
+    "SIN",
+    "SAW",
+    "SQR",
+    "TRP",
+    "S&H",
+    "RND",
+    "CHS"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "c2sync",
+   "name": "COSM 2 LFO KEY SYNC",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "asw",
+   "name": "AMP SWITCH",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "alevel",
+   "name": "AMP LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "apan",
+   "name": "AMP PAN",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "aa",
+   "name": "AMP ATTACK",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "ad",
+   "name": "AMP DECAY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "as",
+   "name": "AMP SUSTAIN",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "ar",
+   "name": "AMP RELEASE",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "amfx",
+   "name": "AMP MFX SEND",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "acho",
+   "name": "AMP CHORUS SEND",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "arev",
+   "name": "AMP REVERB SEND",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "arate",
+   "name": "AMP LFO RATE",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "adelay",
+   "name": "AMP LFO DELAY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "alfod",
+   "name": "AMP LEVEL LFO",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "alfo",
+   "name": "AMP LFO WAVE",
+   "options": [
+    "TRI",
+    "SIN",
+    "SAW",
+    "SQR",
+    "TRP",
+    "S&H",
+    "RND",
+    "CHS"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "async",
+   "name": "AMP LFO KEY SYNC",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "msw",
+   "name": "MFX SWITCH",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "mtype",
+   "name": "MFX TYPE",
+   "options": [
+    "THRU",
+    "PARAMETRIC EQ",
+    "GRAPHIC EQ",
+    "RESONANT FILTER",
+    "ISOLATOR & FLT",
+    "DISTORTION / OD",
+    "AMP SIMULATOR",
+    "AUTO WAH",
+    "HUMANIZER",
+    "DYNAMIC PROC",
+    "TAPE ECHO SIM",
+    "STEREO DELAY",
+    "MULTI TAP DELAY",
+    "REVERSE DELAY",
+    "VOCAL ECHO",
+    "BAND PASS DELAY",
+    "ANALOGDLY->CHO",
+    "DIGITAL CHORUS",
+    "SPACE CHORUS",
+    "HEXA CHORUS",
+    "ANALOG FLANGER",
+    "BOSS FLANGER",
+    "STEP FLANGER",
+    "ANALOG PHASER",
+    "DIGITAL PHASER",
+    "ROTARY",
+    "TREMOLO/AUTOPAN",
+    "STEREO PITCHSHF",
+    "OD/DS->CHO/FLG",
+    "OD/DS->DELAY",
+    "CHO/FLG->DELAY",
+    "ENH->CHO/FLG",
+    "ENH->DELAY",
+    "VOCAL MULTI",
+    "GUITAR MULTI",
+    "BASS MULTI",
+    "EP MULTI",
+    "KEYBOARD MULTI",
+    "PHONOGRAPH",
+    "RADIO TUNING",
+    "BIT RATE CONV",
+    "PSEUDO STEREO"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "mlevel",
+   "name": "MFX LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "mcho",
+   "name": "MFX TO CHORUS",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "mrev",
+   "name": "MFX TO REVERB",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "mp1",
+   "name": "MFX PARAM 1",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "mp2",
+   "name": "MFX PARAM 2",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "mp3",
+   "name": "MFX PARAM 3",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "mp4",
+   "name": "MFX PARAM 4",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "mp5",
+   "name": "MFX PARAM 5",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "mp6",
+   "name": "MFX PARAM 6",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "csw",
+   "name": "CHORUS SWITCH",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "ctype",
+   "name": "CHORUS TYPE",
+   "options": [
+    "OFF",
+    "CHORUS 1",
+    "CHORUS 2",
+    "CHORUS 3",
+    "CHORUS 4",
+    "FEEDBACK CHORUS",
+    "FLANGER",
+    "SHORT DELAY",
+    "FBK SHORT DELAY"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "clevel",
+   "name": "CHORUS LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "crev",
+   "name": "CHORUS TO REVERB",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "cp1",
+   "name": "CHORUS PARAM 1",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "cp2",
+   "name": "CHORUS PARAM 2",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "cp3",
+   "name": "CHORUS PARAM 3",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "cp4",
+   "name": "CHORUS PARAM 4",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "rsw",
+   "name": "REVERB SWITCH",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "rtype",
+   "name": "REVERB TYPE",
+   "options": [
+    "ROOM 1",
+    "ROOM 2",
+    "ROOM 3",
+    "HALL 1",
+    "HALL 2",
+    "HALL 3",
+    "GARAGE",
+    "PLATE",
+    "NON-LINEAR",
+    "DELAY"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "rlevel",
+   "name": "REVERB LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "rp1",
+   "name": "REVERB TIME",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "rp2",
+   "name": "REVERB HF DAMP",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "rp3",
+   "name": "REVERB PRE DELAY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "rp4",
+   "name": "REVERB TONE",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "rp5",
+   "name": "REVERB PARAM 5",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x1src",
+   "name": "MATRIX 1 SOURCE",
+   "min": 0,
+   "max": 108,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x1d1",
+   "name": "MATRIX 1 DEST 1",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x1s1",
+   "name": "MATRIX 1 SENS 1",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x1d2",
+   "name": "MATRIX 1 DEST 2",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x1s2",
+   "name": "MATRIX 1 SENS 2",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x2src",
+   "name": "MATRIX 2 SOURCE",
+   "min": 0,
+   "max": 108,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x2d1",
+   "name": "MATRIX 2 DEST 1",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x2s1",
+   "name": "MATRIX 2 SENS 1",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x2d2",
+   "name": "MATRIX 2 DEST 2",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x2s2",
+   "name": "MATRIX 2 SENS 2",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x3src",
+   "name": "MATRIX 3 SOURCE",
+   "min": 0,
+   "max": 108,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x3d1",
+   "name": "MATRIX 3 DEST 1",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x3s1",
+   "name": "MATRIX 3 SENS 1",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x3d2",
+   "name": "MATRIX 3 DEST 2",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x3s2",
+   "name": "MATRIX 3 SENS 2",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x4src",
+   "name": "MATRIX 4 SOURCE",
+   "min": 0,
+   "max": 108,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x4d1",
+   "name": "MATRIX 4 DEST 1",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x4s1",
+   "name": "MATRIX 4 SENS 1",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x4d2",
+   "name": "MATRIX 4 DEST 2",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x4s2",
+   "name": "MATRIX 4 SENS 2",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x5src",
+   "name": "MATRIX 5 SOURCE",
+   "min": 0,
+   "max": 108,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x5d1",
+   "name": "MATRIX 5 DEST 1",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x5s1",
+   "name": "MATRIX 5 SENS 1",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x5d2",
+   "name": "MATRIX 5 DEST 2",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x5s2",
+   "name": "MATRIX 5 SENS 2",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x6src",
+   "name": "MATRIX 6 SOURCE",
+   "min": 0,
+   "max": 108,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x6d1",
+   "name": "MATRIX 6 DEST 1",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x6s1",
+   "name": "MATRIX 6 SENS 1",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x6d2",
+   "name": "MATRIX 6 DEST 2",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x6s2",
+   "name": "MATRIX 6 SENS 2",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x7src",
+   "name": "MATRIX 7 SOURCE",
+   "min": 0,
+   "max": 108,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x7d1",
+   "name": "MATRIX 7 DEST 1",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x7s1",
+   "name": "MATRIX 7 SENS 1",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x7d2",
+   "name": "MATRIX 7 DEST 2",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x7s2",
+   "name": "MATRIX 7 SENS 2",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x8src",
+   "name": "MATRIX 8 SOURCE",
+   "min": 0,
+   "max": 108,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x8d1",
+   "name": "MATRIX 8 DEST 1",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x8s1",
+   "name": "MATRIX 8 SENS 1",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x8d2",
+   "name": "MATRIX 8 DEST 2",
+   "min": 0,
+   "max": 78,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "x8s2",
+   "name": "MATRIX 8 SENS 2",
+   "min": -63,
+   "max": 63,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "motif",
+   "name": "ARP MOTIF",
+   "options": [
+    "UP",
+    "DOWN",
+    "UP&DOWN",
+    "RANDOM",
+    "NOTE-ORDER",
+    "RHYTHM",
+    "PHRASE",
+    "AUTO"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "agrid",
+   "name": "ARP GRID",
+   "options": [
+    "1/4",
+    "1/8",
+    "1/8.",
+    "1/16",
+    "1/16.",
+    "1/32"
+   ],
+   "default": 3,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "aoct",
+   "name": "ARP OCTAVES",
+   "min": -3,
+   "max": 3,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "aend",
+   "name": "ARP END POINT",
+   "min": 1,
+   "max": 32,
+   "default": 16,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "adur",
+   "name": "ARP DURATION",
+   "min": 0,
+   "max": 100,
+   "default": 80,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "ashuf",
+   "name": "ARP SHUFFLE",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "ares",
+   "name": "ARP SHUFFLE RES",
+   "options": [
+    "16TH",
+    "8TH"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "avelo",
+   "name": "ARP KEY VELOCITY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "k1",
+   "name": "C1",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "k2",
+   "name": "C2",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "padx",
+   "name": "PAD X",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "pady",
+   "name": "PAD Y",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "beam",
+   "name": "BEAM",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "vol",
+   "name": "VOLUME",
+   "min": 0,
+   "max": 100,
+   "default": 80,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "inp",
+   "name": "INPUT",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "e1",
+   "name": "PANEL E1",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "e2",
+   "name": "PANEL E2",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "e3",
+   "name": "PANEL E3",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "e4",
+   "name": "PANEL E4",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "e5",
+   "name": "PANEL E5",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "e6",
+   "name": "PANEL E6",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "e7",
+   "name": "PANEL E7",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "e8",
+   "name": "PANEL E8",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+VXT contains work by others. Each part keeps its own licence. The whole plugin is under GPL-3.0 (LICENSE), because of the ESP code.
+
+VXT Emulator (upstream/crates, plugin/src/up, art/wire.z, art/panel.z, the design)   Copyright (c) 2026 Zerosize Audio   https://github.com/zerosize-audio/vxt
+  The plugin is GPL-3.0; the crates without ESP code are MIT OR Apache-2.0. Commit in upstream/COMMIT. The desktop editor and tools are left out. Changed for this port:
+  upstream/crates/engine/src/machine_id.rs (where the snapshot's key comes from), qos.rs (thread start hook),
+  state.rs (the patch memory can be read), synth_state.rs (building a patch from the OS's parameter table).
+ESP effects emulation (upstream/crates/esp-dsp, esp-native, esp-jit)   GPL-3.0   from gearmulator, by The Usual Suspects   https://github.com/dsp56300/gearmulator
+AsmJit (in upstream/crates/esp-native)   Zlib   Copyright (c) Petr Kobalicek and contributors   text beside it
+Other Rust libraries (versions in Cargo.lock)   MIT and/or Apache-2.0, or as stated in each
+MPC plugin wrapper and release tools (third_party)   MIT   Copyright (c) 2026 sd88me and contributors
+Geist and Geist Mono (art/*.ttf)   SIL Open Font License 1.1, text in art/OFL.txt
+Roboto Condensed (art/RobotoCondensed-Bold.ttf)   SIL Open Font License 1.1, text in art/OFL-RobotoCondensed.txt
+Rust standard library   MIT OR Apache-2.0
+
+Changes and additions for this port: Copyright (c) 2026 L'Cronx, GPL-3.0.
+Roland's operating system, its patches and its sampled waves are not included.

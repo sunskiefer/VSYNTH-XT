@@ -1,0 +1,11 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+#include <string.h>
+enum { W = 2560, H = 1256 }; static float Z[W * H]; static unsigned char L[W * H], O[W * H];
+static float *rd(FILE *f, int k, unsigned *n) { fread(n, 4, 1, f); float *p = malloc(*n * k * 4 + 4); fread(p, 4 * k, *n, f); return p; }
+static void tri(const float *t, int lit) { if (t[2] < .1 || t[5] < .1 || t[8] < .1) return; float x0 = fminf(t[0], fminf(t[3], t[6])), x1 = fmaxf(t[0], fmaxf(t[3], t[6])), y0 = fminf(t[1], fminf(t[4], t[7])), y1 = fmaxf(t[1], fmaxf(t[4], t[7])); float d = (t[4] - t[7]) * (t[0] - t[6]) + (t[6] - t[3]) * (t[1] - t[7]); if (fabsf(d) < 1e-6) return;
+  for (int y = y0 < 0 ? 0 : (int)y0; y <= y1 && y < H; y++) for (int x = x0 < 0 ? 0 : (int)x0; x <= x1 && x < W; x++) { float px = x + .5f, py = y + .5f, a = ((t[4] - t[7]) * (px - t[6]) + (t[6] - t[3]) * (py - t[7])) / d, b = ((t[7] - t[1]) * (px - t[6]) + (t[0] - t[6]) * (py - t[7])) / d, c = 1 - a - b; if (a < 0 || b < 0 || c < 0) continue; float z = 1 / (a / t[2] + b / t[5] + c / t[8]); float *q = &Z[y * W + x]; if (lit) { if (z < *q + .06f) O[y * W + x] = 255; } else if (z < *q) *q = z; } }
+int main(int c, char **v) { FILE *f = fopen(v[1], "rb"); unsigned nt, nl, ne; float *t = rd(f, 9, &nt), *l = rd(f, 9, &nl), *e = rd(f, 7, &ne); for (int i = 0; i < W * H; i++) Z[i] = 1e9; for (unsigned i = 0; i < nt; i++) tri(t + i * 9, 0); for (unsigned i = 0; i < nl; i++) tri(l + i * 9, 1);
+  for (unsigned i = 0; i < ne; i++) { float *q = e + i * 7; if (q[2] < .1 || q[5] < .1) continue; float dx = q[3] - q[0], dy = q[4] - q[1], n = fmaxf(fabsf(dx), fabsf(dy)); if (n > 20000) continue; int k = (int)n + 1; for (int j = 0; j <= k; j++) { float u = (float)j / k, x = q[0] + dx * u, y = q[1] + dy * u, z = 1 / ((1 - u) / q[2] + u / q[5]); for (int a = 0; a < 4; a++) { int X = (int)x + (a & 1), Y = (int)y + (a >> 1); if (X < 0 || Y < 0 || X >= W || Y >= H) continue; int p = Y * W + X; if (z > Z[p] + .035f) continue; int s = (int)(q[6] / .264f * 255); if (s > 255) s = 255; if (s > L[p]) L[p] = s; } } }
+  FILE *o = fopen(v[2], "wb"); unsigned char *im[2] = {L, O}; for (int k = 0; k < 2; k++) for (int y = 0; y < H; y += 2) for (int x = 0; x < W; x += 2) { int p = y * W + x; fputc((im[k][p] + im[k][p + 1] + im[k][p + W] + im[k][p + W + 1]) / 4 & 0xF8, o); } fclose(o); return 0; }
